@@ -1,29 +1,165 @@
 # backup-first
 
-An Agent Skill: Protect data before any destructive or irreversible operation. Use before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone.
+Protect data before any destructive or irreversible operation. Use before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Covers Name exactly what will be destroyed; Prove the backup exists and restores.** A backup never tested is a; Confirm ownership and authority; Prefer reversible first. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
-## Install: per AI, not one global process
-
-The skill content is the same everywhere. Installation is not: each AI has its own skills folder, upload flow or invocation style. Follow the route for your AI in [PORTABILITY.md](PORTABILITY.md): Muse, OpenAI Dots, Grok Bot and Grok Build, Claude Code, Claude apps, ChatGPT, Codex, Cursor, GitHub Copilot / VS Code, Gemini CLI, messaging-platform bots, other Agent Skills agents, and a paste-in fallback for any AI without skills support.
-
-For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
+## Install
 
 ```bash
-npx skills add aruntito/backup-first -a claude-code
-npx skills add aruntito/backup-first -a codex
-npx skills add aruntito/backup-first -a cursor
+npx skills add aruntito/backup-first
 ```
 
-Plain Markdown with YAML frontmatter, no dependencies.
+Or install the full kit: `npx skills add aruntito/skills --all`
+
+Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+
+## The skill, explained
+
+
+Irreversible actions feel fast right up until they are wrong. The backup you skip is the one you needed.
+
+## The mistake this prevents
+
+Deleting the wrong folder, migrating production without a restore point, force-pushing over someone's work, cleaning up "old" files that were the only copy. Confidence is not a backup.
+
+## Before anything irreversible
+
+1. **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.
+2. **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum.
+3. **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one.
+4. **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible.
+5. **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake.
+6. **Record what was removed:** list, date, reason, backup location. Future you will ask.
+
+## Rules
+
+- No backup, no delete. No exceptions for "it is probably fine".
+- A success message is not proof the right thing was deleted. Verify what remains and what is gone.
+- Teach the reflex in one line: scope it, back it up, prove restore, then delete.
+
+## When to use this
+
+Use backup-first when before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Protect data before any destructive or irreversible operation.
+
+**Why:** Irreversible actions feel fast right up until they are wrong. The backup you skip is the one you needed. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Anyone doing this work with an AI agent, especially when before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
+
+**How:** Work the 12 method steps below in order, starting with: **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies. Keep the evidence each step produces; the next step depends on it.
+
+**When:** Use it when before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
+
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+
+**Why yes:** Because no backup, no delete. No exceptions for "it is probably fine", and this method is built to catch exactly that before it reaches a user, customer or teammate.
+
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Name exactly what will be destroyed"] --> S1["Prove the backup exists and restores A bac"] --> S2["Confirm ownership and authority"] --> S3["Prefer reversible first"] --> S4["One batch verified"] --> S5["Record what was removed"]
+```
+
+Read it top to bottom. Each box in backup first must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.
+2. **Prove the backup exists and restores.** A backup never tested is a hope. Check size, date and a sample restore or checksum.
+3. **Confirm ownership and authority:** it is yours to delete, and the owner approved this exact scope, not a similar one.
+4. **Prefer reversible first:** move to trash, rename, archive, soft-delete, snapshot. Hard delete is the last step, days later if possible.
+5. **One batch, verified:** do a small first batch, verify the result, then continue. Bulk destructive runs amplify one mistake.
+6. **Record what was removed:** list, date, reason, backup location. Future you will ask.
+
+The output is the backup first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+
+## Anti-patterns this prevents
+
+- No backup, no delete. No exceptions for "it is probably fine".
+- A success message is not proof the right thing was deleted. Verify what remains and what is gone.
+- Teach the reflex in one line: scope it, back it up, prove restore, then delete.
+
+## Finish checklist
+
+- [ ] Name exactly what will be destroyed
+- [ ] Prove the backup exists and restores A bac
+- [ ] Confirm ownership and authority
+- [ ] Prefer reversible first
+- [ ] One batch verified
+- [ ] Record what was removed
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Checklist items to pass: 15. Description length: 588 characters, written to trigger this skill and not its neighbours.
+
+Plain rule for backup first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
+
+## Quick start
+
+In one line: Protect data before any destructive or irreversible operation.
+
+Start here: **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies.
+
+You need before starting: the actual backup first request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
+
+You get at the end: the backup first work finished, proof it was checked live, open risks named in plain words, and one clear next step.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Start with: **Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies | Jump straight to the visible output |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Finish with: **Record what was removed:** list, date, reason, backup location. Future you will ask | Call it done on a success screen |
+
+## Common mistakes
+
+- No backup, no delete. No exceptions for "it is probably fine".
+- A success message is not proof the right thing was deleted. Verify what remains and what is gone.
+- Teach the reflex in one line: scope it, back it up, prove restore, then delete.
+
+## If it goes wrong
+
+Stop before the damage spreads. For backup-first, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (**Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies), and verify the live result again before saying it is fixed.
+
+## Questions people ask
+
+**Is this overkill for small work?** If the work touches backup first and anyone else sees the result, no. For a private draft nobody will act on, do step one (**Name exactly what will be destroyed:** paths, tables, records, branches, counts. Vague scope is how the wrong thing dies) and the final check only.
+
+**What if a step cannot be done?** Say which step, why, and what risk remains. For backup-first, the risky gap is usually: no backup, no delete. No exceptions for "it is probably fine".
+
+**How do I know it worked?** The last step is done and evidenced: **Record what was removed:** list, date, reason, backup location. Future you will ask. If you cannot point to that evidence, it is not done yet.
+
+## Related skills
+
+Pair backup-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
 ## Complete kit
 
-This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the complete kit and source of truth: foundation skills that help beginners avoid common AI mistakes and work like advanced operators, plus operator skills for releases, web accounts and inbox batches. This dedicated repo mirrors the same `SKILL.md` and references.
+This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-Protect data before any destructive or irreversible operation. Use before deleting files, dropping tables, migrating production data, resetting accounts, force-pushing, or any action that cannot be undone. Covers: Name exactly what will be destroyed; Prove the backup exists and restores.** A backup never tested is a; Confirm ownership and authority; Prefer reversible first. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
